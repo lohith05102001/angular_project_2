@@ -1,8 +1,10 @@
-import { counterReducer } from "../actions/counter.reducer";
-import { todoReducer } from "../actions/todo.reducer";
+import { counterReducer } from "../reducer/counter.reducer";
+import { employeesReducer } from "../reducer/employee.reducer";
+import { todoReducer } from "../reducer/todo.reducer";
 
 export const myStore = {
     count : counterReducer,
-    todoReducer : todoReducer
+    todoReducer : todoReducer,
+    employees: employeesReducer,
 
 };
